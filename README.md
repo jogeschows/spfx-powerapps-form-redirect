@@ -1,0 +1,1 @@
+# spfx-powerapps-form-redirect
