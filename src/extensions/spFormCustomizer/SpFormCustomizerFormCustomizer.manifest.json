@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-extension-manifest.schema.json",
+  "id": "689ccf63-4cfb-490b-b812-dec3654f98ff",
+  "alias": "SpFormCustomizerFormCustomizer",
+  "componentType": "Extension",
+  "extensionType": "FormCustomizer",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false
+}

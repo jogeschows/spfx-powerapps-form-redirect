@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://parimi.sharepoint.com/learning/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "689ccf63-4cfb-490b-b812-dec3654f98ff",
+        "PageType": 8,
+        "RootFolder": "/learning/Lists/Employees",
+        "properties": {
+          "appURL": "https://apps.powerapps.com/play/e/default-8a54ccb1-0d63-464b-8535-50d28d41356e/a/62f1ff43-13b2-41dd-b89f-2d2f5643e24a"
+        }
+      }
+    },
+    "spFormCustomizer_NewForm": {
+      "pageUrl": "https://parimi.sharepoint.com/learning/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "689ccf63-4cfb-490b-b812-dec3654f98ff",
+        "PageType": 8,
+        "RootFolder": "/learning/Lists/Employees",
+        "properties": {
+          "appURL": "https://apps.powerapps.com/play/e/default-8a54ccb1-0d63-464b-8535-50d28d41356e/a/62f1ff43-13b2-41dd-b89f-2d2f5643e24a"
+        }
+      }
+    },
+    "spFormCustomizer_EditForm": {
+      "pageUrl": "https://parimi.sharepoint.com/learning/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "689ccf63-4cfb-490b-b812-dec3654f98ff",
+        "PageType": 6,
+        "RootFolder": "/learning/Lists/Employees",
+        "ID": 1,
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "spFormCustomizer_ViewForm": {
+      "pageUrl": "https://parimi.sharepoint.com/learning/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "689ccf63-4cfb-490b-b812-dec3654f98ff",
+        "PageType": 4,
+        "RootFolder": "/learning/Lists/Employees",
+        "ID": 1,
+        "properties": {
+          "appURL": "https://apps.powerapps.com/play/e/default-8a54ccb1-0d63-464b-8535-50d28d41356e/a/62f1ff43-13b2-41dd-b89f-2d2f5643e24a"
+        }
+      }
+    }
+  }
+}
